@@ -2,7 +2,7 @@
 
 Aplicação web desenvolvida individualmente para demonstrar o uso do banco de dados NoSQL **MongoDB** (orientado a documentos) integrado a uma API **FastAPI** e interface web interativa. O projeto implementa operações completas de CRUD, filtros por arrays/regex, índices e pipeline de agregação.
 
-> **Vídeo de demonstração (5 minutos):** [Assista aqui](videos/demonstracao.mp4) *(ou substitua pelo link do YouTube/Drive)*
+> **Vídeo de demonstração (5 minutos):** [Assista aqui](videos/demonstracao.mp4)
 
 ## Objetivo
 
